@@ -73,6 +73,17 @@ My work spans AI agents, intelligent websites, multilingual AI, LLM evaluation, 
     <p><a href="https://redailab.gabrielacotoara.com">View Red AI Lab Project</a></p>
   </td>
 </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://amerifind.shop/">
+        <img src="https://gabrielacotoara.com/assets/amerifind.jpg" alt="AmeriFind storefront with the Aria shopping assistant" width="640">
+      </a>
+      <h3>AmeriFind</h3>
+      <p><strong>Fashion Discovery &amp; Shopping Assistant</strong><br>
+      Ask Aria to find products by style, designer, or budget, compare finds, and get outfit suggestions.</p>
+      <p><a href="https://amerifind.shop/">Explore the AmeriFind preview</a></p>
+    </td>
+  </tr>
 </table>
  
 <details>
